@@ -1,0 +1,14 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200') center/cover no-repeat;
+  height: 360px;
+}
+
+.product-img {
+  height: 220px;
+  object-fit: cover;
+}
